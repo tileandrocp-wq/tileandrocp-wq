@@ -1,6 +1,6 @@
 <div align="center">
 
-# 👋 Olá, eu sou Leandro!
+# 👋 Olá, eu sou Leandro.
 
 ### 🚀 Dev Full_Stack em formação
 
