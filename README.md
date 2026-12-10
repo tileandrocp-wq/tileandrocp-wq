@@ -2,7 +2,7 @@
 
 # 👋 Olá, eu sou Leandro.
 
-### 🚀 Dev Full_Stack em formação
+### 🚀
 
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:00C9FF,100:6C63FF&text=Leandro%20Paiva&fontSize=45&fontColor=ffffff&animation=fadeIn"/>
@@ -16,10 +16,10 @@
 
 # 👨‍💻 Sobre mim
 
-<p>🪖DESENVOLVEDOR FULL-STACK </p>
+<p> </p>
 <p>BR-CE-FORTALEZA</p>
 <br>
-<p>👨‍💻Olá me chamo Leandro!!, Sou um aspirante a desenvolvedor Full Stack apaixonado por tecnologia e pelo aprendizado contínuo. Atualmente, estou aprimorando minhas habilidades em Python, JavaScript, PostreSQL, e inteligência artificial, com o objetivo de desenvolver aplicações web modernas ​​e seguras. Curso Análise e Desenvolvimento de Sistemas na Universidade Estácio, tenho interesse em aprender novas tecnologias e contribuir para o desenvolvimento de sistemas, personalizados de acordo com as preferências do cliente🚩.
+<p>👨‍💻Olá me chamo Leandro!!,Sou apaixonado por tecnologia e pelo aprendizado contínuo. Atualmente, estou aprimorando minhas habilidades em Python, JavaScript, PostreSQL, e inteligência artificial, com o objetivo de desenvolver aplicações web modernas ​​e seguras. Curso Análise e Desenvolvimento de Sistemas na Universidade Estácio, tenho interesse em aprender novas tecnologias e contribuir para o desenvolvimento de sistemas, personalizados de acordo com as preferências do cliente🚩.
 </p>
 
 # 📫 Contato
@@ -38,7 +38,7 @@
 
 ---
 
-- 🎯 Focado em Desenvolvimento Full Stack
+- 🎯 Focado
 - 💻 Estudando Python, JavaScript
 - 🌐 Aprendendo Redes de Computadores
 - 📚 Sempre aprendendo novas tecnologias
