@@ -39,7 +39,7 @@
 ---
 
 - 🎯 Focado
-- 💻 Estudando Python, JavaScript
+- 💻 Estudando Python, JavaScript...
 - 🌐 Aprendendo Redes de Computadores
 - 📚 Sempre aprendendo novas tecnologias
 
