@@ -50,7 +50,7 @@
 <p align="center">
 
 <p>FRONT-END</p>
-<img src="https://skillicons.dev/icons?i= html,css,js,python"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,python"/>
 <p>BACK-END</p>
 <img src="https://skillicons.dev/icons?i=nodejs,js,python"/>
 ---
