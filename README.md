@@ -59,10 +59,10 @@
 
 - ✅ Python
 - ✅ PostreSQL
-- ✅ FastAPI
 - ✅ JavaScript
 - ✅ Git E Github
 - ✅ Redes
+
 
 ---
 
