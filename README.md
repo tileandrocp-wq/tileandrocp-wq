@@ -26,7 +26,7 @@
 
 <p align="center">
 
-<a href=https://www.linkedin.com/in/leandro-undefined-78561644b/">
+<a href=
 <img src="https://skillicons.dev/icons?i=linkedin"/>
 </a>
 
