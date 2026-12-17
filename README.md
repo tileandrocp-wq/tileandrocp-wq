@@ -50,9 +50,9 @@
 <p align="center">
 
 <p>FRONT-END</p>
-<img src="https://skillicons.dev/icons?i=react,html,css,js,npm,python"/>
+<img src="https://skillicons.dev/icons?i=react,html,css,js,python"/>
 <p>BACK-END</p>
-<img src="https://skillicons.dev/icons?i=nodejs,js,python,npm,django,flask,fastapi,hostiger"/>
+<img src="https://skillicons.dev/icons?i=nodejs,js,python"/>
 ---
 
 # 📚 Atualmente estudando
@@ -70,7 +70,7 @@
 
 <p align="center">
 <p>🏗️tecnologias & sistemas operacionais</p>
-<img src="https://skillicons.dev/icons?i=vscode,linux,windows,"/>
+<img src="https://skillicons.dev/icons?i=vscode,windows,"/>
 
 </p>
 
