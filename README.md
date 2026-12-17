@@ -5,7 +5,7 @@
 ### 🚀
 
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:00C9FF,100:6C63FF&text=Leandro%20Paiva&fontSize=45&fontColor=ffffff&animation=fadeIn"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:00C9FF,100:6C63FF&text=Leandro%20&fontSize=45&fontColor=ffffff&animation=fadeIn"/>
 
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&center=true&vCenter=true&width=650&lines=Python+Estudante;Dev+Full_Stack;Fast+API;DevSecOps+Estudante;Em+Desenvolvimento..." />
